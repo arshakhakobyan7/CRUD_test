@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Users</h1>
+
+    <form id="user-form">
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="name" type="text" placeholder="Name">
+        <input id="password" type="password" placeholder="Password" required>
+        <button type="submit">Add user</button>
+    </form>
+
+    <form id="find-form">
+        <input id="find-id" type="number" min="1" placeholder="User ID" required>
+        <button type="submit">Find by ID</button>
+    </form>
+    <p id="find-result"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Email</th>
+                <th>Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="users-table"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>

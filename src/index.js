@@ -1,6 +1,6 @@
 import express from "express";
 import "dotenv/config";
-import userRouter from "./user.router.js";
+import userRouter from "./router/user.router.js";
 
 const app = express();
 

@@ -1,4 +1,4 @@
-import * as userService from "./user.service.js";
+import * as userService from "../service/user.service.js";
 
 
 export async function createUser(req, res) {

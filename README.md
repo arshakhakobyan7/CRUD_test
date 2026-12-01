@@ -61,10 +61,10 @@ Example body for `POST /users`:
 ## Project structure
 
 ```
-prisma/schema.prisma   database model (User)
-src/index.js           Express server
-src/user.router.js     routes (URL + method → controller)
-src/user.controller.js reads request, sends response
-src/user.service.js    works with the database (Prisma)
-public/                frontend (index.html, style.css, app.js)
+prisma/schema.prisma              database model (User)
+src/index.js                      Express server
+src/router/user.router.js         routes (URL + method → controller)
+src/controller/user.controller.js reads request, sends response
+src/service/user.service.js       works with the database (Prisma)
+public/                           frontend (index.html, style.css, app.js)
 ```
